@@ -40,4 +40,3 @@
 * Best Practices in Secure Web Development (Dec 4, 2013)
 * Continuous Integration and Jenkins (Nov 6, 2013)
 * Modern Version Control System & Git Essentials  (Oct 2, 2013)
-* Hybrid mobile app development and Ionic (Nov 4, 2015 )
